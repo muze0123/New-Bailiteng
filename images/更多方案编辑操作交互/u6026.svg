@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="11px" height="11px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1 0 0 1 -3100 -1961 )">
+    <path d="M 3105.5 1961  C 3108.58 1961  3111 1963.42  3111 1966.5  C 3111 1969.58  3108.58 1972  3105.5 1972  C 3102.42 1972  3100 1969.58  3100 1966.5  C 3100 1963.42  3102.42 1961  3105.5 1961  Z " fill-rule="nonzero" fill="#ffffff" stroke="none" />
+    <path d="M 3105.5 1961.5  C 3108.3 1961.5  3110.5 1963.7  3110.5 1966.5  C 3110.5 1969.3  3108.3 1971.5  3105.5 1971.5  C 3102.7 1971.5  3100.5 1969.3  3100.5 1966.5  C 3100.5 1963.7  3102.7 1961.5  3105.5 1961.5  Z " stroke-width="1" stroke="#ffffff" fill="none" />
+  </g>
+</svg>

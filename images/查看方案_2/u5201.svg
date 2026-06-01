@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="525px" height="268px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1 0 0 1 -425 -2430 )">
+    <path d="M 425 2430  L 950 2430  L 950 2698  L 425 2698  L 425 2430  " fill-rule="nonzero" fill="#cccccc" stroke="none" />
+    <path d="M 444 2449  L 931 2449  L 931 2679  L 444 2679  L 444 2449  " fill-rule="nonzero" fill="#ffffff" stroke="none" />
+    <path d="M 718.1 2510.3999999999996  C 706.844 2510.3999999999996  698 2501.5559999999996  698 2490.2999999999997  C 698 2479.044  706.844 2470.2  718.1 2470.2  C 729.356 2470.2  738.2 2479.044  738.2 2490.2999999999997  C 738.2 2501.5559999999996  729.356 2510.3999999999996  718.1 2510.3999999999996  " fill-rule="nonzero" fill="#cccccc" stroke="none" />
+    <path d="M 451 2673  L 451 2553.65  L 569.5 2499.4  L 735.4 2606.536  L 830.2 2531.95  L 925 2606.536  L 925 2673  L 451 2673  " fill-rule="nonzero" fill="#169bd5" stroke="none" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="505px" height="60px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1 0 0 1 -135 -2405 )">
+    <path d="M 5 55  L 5 13.61471861471864  L 0.8444714459295142 9.216281895503926  L 5 5  C 5 2.199999999999818  7.199999999999989 0  10 0  L 500 0  C 502.79999999999995 0  505 2.199999999999818  505 5  L 505 55  C 505 57.80000000000018  502.79999999999995 60  500 60  L 10 60  C 7.199999999999989 60  5 57.80000000000018  5 55  Z " fill-rule="nonzero" fill="#ffffff" stroke="none" transform="matrix(1 0 0 1 135 2405 )" />
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="260px" height="180px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask fill="white" id="clip6894">
+      <path d="M 303 571  C 297.45 571  293 566.55  293 561  L 293 401  C 293 395.45  297.45 391  303 391  L 543 391  C 548.55 391  553 395.45  553 401  L 553 561  C 553 566.55  548.55 571  543 571  " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <g transform="matrix(1 0 0 1 -293 -391 )">
+    <path d="M 293 391  L 553 391  L 553 571  L 293 571  L 293 391  " fill-rule="nonzero" fill="#cccccc" stroke="none" mask="url(#clip6894)" />
+    <path d="M 306 404  L 540 404  L 540 558  L 306 558  L 306 404  " fill-rule="nonzero" fill="#ffffff" stroke="none" mask="url(#clip6894)" />
+    <path d="M 441.70000000000005 445  C 434.14000000000004 445  428.20000000000005 439.06  428.20000000000005 431.5  C 428.20000000000005 423.94  434.14000000000004 418  441.70000000000005 418  C 449.26000000000005 418  455.20000000000005 423.94  455.20000000000005 431.5  C 455.20000000000005 439.06  449.26000000000005 445  441.70000000000005 445  " fill-rule="nonzero" fill="#cccccc" stroke="none" mask="url(#clip6894)" />
+    <path d="M 311 554  L 311 474.25  L 367.25 438  L 446 493.7692307692308  L 491 459.75  L 536 493.7692307692308  L 536 554  L 311 554  " fill-rule="nonzero" fill="#169bd5" stroke="none" mask="url(#clip6894)" />
+  </g>
+</svg>
